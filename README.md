@@ -126,9 +126,9 @@ Full SQL queries are available in [bank_loan_verification.sql](sqlQuery/BankLoan
 Loan-Lens/
 │
 ├── dashboardImages/
-│   ├── Summary.jpeg
+│   ├── Details.jpeg
 │   ├── Overview.jpeg
-│   └── Details.jpeg
+│   └── Summary.jpeg
 ├── dataset/
 │   └── financial_loan.csv
 ├── powerBI/
