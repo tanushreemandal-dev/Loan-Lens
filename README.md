@@ -10,10 +10,12 @@ This end-to-end financial analytics project analyzes **38,576 bank loan records*
 
 To help bank leadership monitor portfolio health and make data-driven lending decisions, the report answers four core questions:
 
-1. **Lending Performance & Momentum:** How are loan applications, funded capital, cash collections, interest rates, and Debt-to-Income (DTI) ratios trending overall, Month-to-Date (**MTD, December 2021**), and Month-over-Month (**MoM**)?
-2. **Portfolio Risk Segmentation:** What share of the portfolio consists of performing **Good Loans** (`Fully Paid` and `Current`) versus defaulted **Bad Loans** (`Charged Off`), and what is the net financial impact of defaults?
-3. **Borrower & Regional Trends:** How does lending demand vary by **month**, **US state**, **loan term**, **employment length**, **loan purpose**, and **home ownership**?
-4. **Granular Auditability:** Can analysts drill down to individual loan records (`ID`, `Grade`, `Issue Date`, `Installment`, `Int Rate`) filtered by state, credit grade, and good vs. bad loan?
+To help bank leadership monitor portfolio health and make data-driven lending decisions, the report answers four core questions:
+
+1. **Lending Performance:** How are applications, funding, collections, interest rates and DTI trending overall, month-to-date (**December 2021**) and month-over-month?
+2. **Portfolio Risk:** What share of loans are **Good** (`Fully Paid`, `Current`) versus **Bad** (`Charged Off`), and what do defaults cost the bank?
+3. **Borrower & Regional Trends:** How does demand vary by month, state, loan term, employment length, purpose and home ownership?
+4. **Loan-Level Detail:** Can analysts drill down to individual loans, filtered by state, grade and good vs. bad status?
 
 > 🎓 **Guided project:** based on a video tutorial by Data Tutorials, built as hands-on practice in Oracle SQL and Power BI.
 ## 🗂️ Dataset
