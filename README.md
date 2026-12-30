@@ -93,12 +93,13 @@ Full SQL queries are available in [bank_loan_verification.sql](sqlQuery/BankLoan
 
 ## 💡 Key Business Insights
 
-- **Strong Net Portfolio Profitability:** Across all 38,576 loans, the bank disbursed **$435.8M** and collected **$473.1M**, a net positive cash inflow of **+$37.3M** (+8.56% return on funded capital).
-- **Loan Quality vs. Charge-Off Loss:** **86.2%** of applications (`33,243` loans) are Good Loans, returning **$435.8M** on **$370.2M** funded. The other **13.8%** (`5,333` loans) were Charged Off, recovering only **$37.3M** against **$65.5M** funded (a **$28.2M** principal shortfall).
-- **Accelerating Year-End Demand:** Applications grew **+6.91% MoM** in December 2021 (`4,314` vs. `4,035`), while funded capital rose **+13.0% MoM**, indicating larger average loan sizes toward year-end.
-- **Purpose:** **Debt consolidation** is the #1 driver of borrowing (`18.2K` applications, ~47% of volume), followed by **credit card** refinancing (`5.0K`).
-- **Term & Stability:** **73.2%** (`28.2K`) of borrowers choose **36-month** loans over 60-month loans (`26.8%`), and borrowers with **10+ years** of employment are the largest segment (`8.9K` applications).
-- **Housing Status:** **Renters (`18.4K`)** and **Mortgage holders (`17.2K`)** account for over 92% of applications.
+- **Overall Returns:** The bank lent $435.8M and collected $473.1M, bringing in $37.3M more than it paid out, even with some loans still being repaid.
+- **Loan Quality:** 86.2% of loans are fully paid or current, while 13.8% were charged off, a significant share for lenders to watch.
+- **Default Impact:** Charged-off loans returned only $37.3M of the $65.5M lent, leaving a $28.2M shortfall.
+- **Year-End Demand:** December applications rose 6.9% over November and funding rose 13.0%, suggesting larger average loans.
+- **Loan Purpose:** Debt consolidation accounts for about 47% of applications, making it the main reason people borrow.
+- **Borrower Profile:** 73.2% chose 36-month terms, and people employed for 10+ years formed the largest group.
+- **Housing Status:** Renters and mortgage holders make up over 92% of applicants.
 
 ## ✅ Skills Demonstrated
 
