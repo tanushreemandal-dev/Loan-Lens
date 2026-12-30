@@ -113,29 +113,29 @@ Full SQL queries are available in [bank_loan_verification.sql](sqlQuery/BankLoan
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/Bank-Loan-Analysis-SQL-PowerBI.git
+   git clone https://github.com/tanushreemandal-dev/Loan-Lens.git
    ```
 2. Import `dataset/financial_loan.csv` into an Oracle SQL environment as `FINANCIAL_LOAN`.
-3. Run `sql/bank_loan_verification.sql` in a SQL worksheet.
-4. Open `powerbi/Bank_Loan_Analysis.pbix` in **Microsoft Power BI Desktop**.
-5. To refresh the data, go to **Transform data → Data source settings** and point to `dataset/financial_loan.csv`.
+3. Run `sqlQuery/BankLoanAnalysis.sql` in a SQL worksheet.
+4. Open the `.pbix` file in the `powerBI` folder using Power BI Desktop.
+5. To refresh the data, go to **Transform data → Data source settings** and select the dataset file.
 
 ## 📁 Repository Structure
 
 ```text
-Bank-Loan-Analysis-SQL-PowerBI/
+Loan-Lens/
 │
+├── dashboardImages/
+│   ├── Summary.jpeg
+│   ├── Overview.jpeg
+│   └── Details.jpeg
 ├── dataset/
-│   └── financial_loan.csv            # Raw dataset (38,576 records, 24 columns)
-├── sql/
-│   └── bank_loan_verification.sql    # KPI & chart verification scripts
-├── powerbi/
-│   └── Bank_Loan_Analysis.pbix       # Interactive 3-page Power BI report
-├── screenshots/
-│   ├── summary_dashboard.png         # Page 1: Executive Summary
-│   ├── overview_dashboard.png        # Page 2: Dimensional & Trend Overview
-│   └── details_dashboard.png         # Page 3: Loan-Level Grid
-└── README.md                         # Project documentation
+│   └── financial_loan.csv
+├── powerBI/
+│   └── Bank_Loan_Analysis.pbix
+├── sqlQuery/
+│   └── Bank_Loan_Analysis.sql
+└── README.md
 ```
 
 ## 🤝 Connect
