@@ -77,19 +77,19 @@ Configured a `Measure` slicer that switches all six visuals on the **Overview** 
 **📊 Summary Dashboard**
 Tracks top-level KPIs (Total, MTD, MoM), compares **Good Loans Issued (`86.2%` / `33.2K` loans)** against **Bad Loans Issued (`13.8%` / `5.3K` loans)**, and breaks down all metrics by `Loan Status`.
 
-![Summary Dashboard](dashboardImages\Summary.jpeg)
+![Summary Dashboard](dashboardImages/Summary.jpeg)
 
 **🗺️ Overview Dashboard**
 Explores six dimensions (**Monthly Trend**, **State Map**, **Loan Term**, **Employee Length**, **Loan Purpose**, **Home Ownership**), controlled by the **Measure** selector and global slicers.
 
-![Overview Dashboard](dashboardImages\Overview.jpeg)
+![Overview Dashboard](dashboardImages/Overview.jpeg)
 
 **🔍 Details Dashboard**
 A row-level audit table displaying `ID`, `Purpose`, `Home Ownership`, `Grade`, `Issue Date`, `Total Funded Amount`, `Int Rate`, `Installment`, and `Total Amount Received`.
 
-![Details Dashboard](dashboardImages\Details.jpeg)
+![Details Dashboard](dashboardImages/Details.jpeg)
 
-Full SQL queries are available in [bank_loan_verification.sql](sqlQuery\BankLoanAnalysis.sql).
+Full SQL queries are available in [bank_loan_verification.sql](sqlQuery/BankLoanAnalysis.sql).
 
 ## 💡 Key Business Insights
 
