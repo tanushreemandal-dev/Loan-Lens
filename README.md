@@ -15,8 +15,7 @@ To help bank leadership monitor portfolio health and make data-driven lending de
 3. **Borrower & Regional Trends:** How does lending demand vary by **month**, **US state**, **loan term**, **employment length**, **loan purpose**, and **home ownership**?
 4. **Granular Auditability:** Can analysts drill down to individual loan records (`ID`, `Grade`, `Issue Date`, `Installment`, `Int Rate`) filtered by state, credit grade, and good vs. bad loan?
 
-> 🎓 **Guided project:** built by following [this video tutorial](https://youtu.be/3I8wd1AShXs) to practise Oracle SQL and Power BI.
-
+> 🎓 **Guided project:** built with the help of an online video tutorial, as hands-on practice in Oracle SQL and Power BI.
 ## 🗂️ Dataset
 
 A bank loan dataset (`financial_loan.csv`) with **38,576 records** and **24 columns**. Key fields used in this analysis include:
