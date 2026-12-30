@@ -61,16 +61,16 @@ Established exact baseline figures to verify the dashboard against:
 | **Average DTI** | **13.33%** | **13.67%** (`13.7%`) | **13.30%** (`13.3%`) | **+2.7%** |
 
 ### 3. Built a Continuous Calendar Table
-Created `Date Table = CALENDAR(MIN('financial_loan'[issue_date]), MAX('financial_loan'[issue_date]))` with `Month Number` and chronologically sorted `Month` columns, linked via a **1-to-Many (`1:*`)** relationship to `financial_loan[issue_date]`.
+Created a continuous calendar table so loan activity could be tracked correctly month by month.
 
 ### 4. Implemented Time Intelligence Measures
-Used `TOTALMTD` for current month metrics, `CALCULATE(..., DATESMTD(DATEADD(..., -1, MONTH)))` for prior month baselines, and `DIVIDE` for safe MoM percentage growth.
+Compared December with November to show whether lending, collections and risk indicators were rising or falling.
 
 ### 5. Classified Portfolio Risk
-Created a `Good Loan vs Bad Loan` column grouping `Fully Paid` and `Current` loans separately from `Charged Off` loans, using `ALL()` in ratio denominators to prevent cross-filter distortion.
+Created a `Good Loan vs Bad Loan` column grouping `Fully Paid` and `Current` loans separately from `Charged Off` loans, to prevent cross-filter distortion.
 
 ### 6. Added a Dynamic Field Parameter
-Configured a `Measure` slicer that switches all six visuals on the **Overview** page between **Total Loan Applications**, **Total Funded Amount**, and **Total Amount Received**.
+Configured a `Measure` slicer that switches the visuals on the **Overview** page between **Total Loan Applications**, **Total Funded Amount**, and **Total Amount Received**.
 
 ### 7. Designed the 3-Page Dashboard
 
