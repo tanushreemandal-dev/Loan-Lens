@@ -1,4 +1,4 @@
-# 🏦 Oracle SQL & Power BI — Bank Loan Portfolio & Risk Analysis
+# 🏦 Loan Lens - Bank Loan Portfolio & Risk Analysis using Oracle SQL & Power BI
 
 Transforming 38,576 bank loan records into an audit-ready, interactive executive view using Oracle SQL and Power BI: KPIs validated, portfolio risk segmented, trends visualized, and loan-level details made traceable.
 
